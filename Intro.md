@@ -14,6 +14,7 @@
 - ppt
 - dual monitor
 - 코드가 적힌 파일, 안적혀있는 파일
+- colab
 
 ## 타겟
 - 비전공자
