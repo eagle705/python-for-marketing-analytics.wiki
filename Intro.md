@@ -4,9 +4,11 @@
 ## 토픽
 - 파이썬 소개 & 환경 설정
   - 기본적인 시각화 예제
+  - 도커: https://github.com/teddylee777/docker-kaggle-ko
 - 스마트스토어 댓글 크롤링 & 시각화(word cloud)
-- sentiment analysis
-- 데이터 분석 library
+- ML: sentiment analysis
+  - [pororo](https://github.com/kakaobrain/pororo) & 기창님 module
+  - clustering.. with bokeh
 - ppt & alert & email 자동화
 
 
@@ -14,7 +16,11 @@
 - ppt
 - dual monitor
 - 코드가 적힌 파일, 안적혀있는 파일
-- colab
+- env
+  - colab
+  - docker
+- library
+  - pororo
 
 ## 타겟
 - 비전공자
