@@ -13,7 +13,13 @@
 ## etc
 - ppt
 - dual monitor
+- 코드가 적힌 파일, 안적혀있는 파일
 
-- reference
+## 타겟
+- 비전공자
+- 문과, 마케팅 준비
+- 입문자
+
+## reference
   - https://github.com/TrainingByPackt/Data-Science-for-Marketing-Analytics
   - https://www.youtube.com/watch?v=jj7AJFmF8iM&list=PLDCcR9U5PWrbldA2XOvyRouSlM04yQCNk
