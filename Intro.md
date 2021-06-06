@@ -13,7 +13,7 @@
 
 
 ## etc
-- ppt
+- ppt + gif + marp vscode
 - dual monitor
 - 코드가 적힌 파일, 안적혀있는 파일
 - env
