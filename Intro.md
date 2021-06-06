@@ -14,6 +14,7 @@
 
 ## etc
 - ppt + gif + marp vscode
+  - [파워포인트에서 Syntax Highlight 적용하기](https://stack.news/2018/01/25/%ED%8C%8C%EC%9B%8C%ED%8F%AC%EC%9D%B8%ED%8A%B8%EC%97%90%EC%84%9C-syntax-highlight-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0/)
 - dual monitor
 - 코드가 적힌 파일, 안적혀있는 파일
 - env
