@@ -6,10 +6,13 @@
   - 기본적인 시각화 예제
   - 도커: https://github.com/teddylee777/docker-kaggle-ko
 - 스마트스토어 댓글 크롤링 & 시각화(word cloud)
+- 엑셀 수정 & 차트 그려주기 & 보고서
+  - https://www.slideshare.net/plusjune/ss-110416117
+- 증권데이터 수정
 - ML: sentiment analysis
   - [pororo](https://github.com/kakaobrain/pororo) & 기창님 module
   - clustering.. with bokeh
-- ppt & alert & email 자동화
+- ppt & alert & email & 메신저 자동화
 
 
 ## etc
