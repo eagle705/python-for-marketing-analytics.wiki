@@ -34,6 +34,9 @@
 - 문과, 마케팅 준비
 - 입문자
 
+- 참고할만한 책
+  - https://book.naver.com/bookdb/book_detail.nhn?bid=20632675
+
 ## reference
   - https://github.com/TrainingByPackt/Data-Science-for-Marketing-Analytics
   - https://www.youtube.com/watch?v=jj7AJFmF8iM&list=PLDCcR9U5PWrbldA2XOvyRouSlM04yQCNk
