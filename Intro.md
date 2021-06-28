@@ -40,3 +40,7 @@
 ## reference
   - https://github.com/TrainingByPackt/Data-Science-for-Marketing-Analytics
   - https://www.youtube.com/watch?v=jj7AJFmF8iM&list=PLDCcR9U5PWrbldA2XOvyRouSlM04yQCNk
+
+
+## 기타
+- 활성함수 시각화: https://docs.microsoft.com/en-us/learn/modules/intro-computer-vision-pytorch/4-multilayer-dense-neural-networks
