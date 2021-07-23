@@ -46,3 +46,4 @@
 - 활성함수 시각화: https://docs.microsoft.com/en-us/learn/modules/intro-computer-vision-pytorch/4-multilayer-dense-neural-networks
 - colab 단축키: https://surfonmedia.tistory.com/1
 - korpora:https://github.com/ko-nlp/korpora
+- sts쪽에서 이 논문이 괜찮은듯..! dropout으로 Contrastive Learning 
